@@ -12,6 +12,9 @@ WCF-Generator.exe запускается с одним параметром - п
 Каждый тип генерации настраивается через свою секцию в кофигурации
 
 ```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+...
 <configSections>
     <!-- Cofiguration of generation repositories-->
     <section name="repositoryGenerator" 
@@ -21,4 +24,6 @@ WCF-Generator.exe запускается с одним параметром - п
     <section name="serialize" 
              type="WCFGenerator.SerializeGeneration.Configuration.SerializeConfiguration, WCF-Generator" />
   </configSections>
+...
+</configuration>
 ```
