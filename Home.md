@@ -9,4 +9,16 @@ WCF-Generator.exe запускается с одним параметром - п
 ..\..\Submodule.YumaPos.WcfGenerator\WCF-Generator.exe  ..\..\WCF-Generator.exe.config
 ```
 
-Каждый тип генерации настраивается через свою секцию в кофигурации. 
+Каждый тип генерации настраивается через свою секцию в кофигурации
+
+```xml
+<configSections>
+    <!-- Cofiguration of generation repositories-->
+    <section name="repositoryGenerator" 
+             type="WCFGenerator.RepositoriesGeneration.Configuration.RepositoryGenerator, WCF-Generator" 
+             allowLocation="false" 
+             allowDefinition="Everywhere" />
+    <section name="serialize" 
+             type="WCFGenerator.SerializeGeneration.Configuration.SerializeConfiguration, WCF-Generator" />
+  </configSections>
+```
