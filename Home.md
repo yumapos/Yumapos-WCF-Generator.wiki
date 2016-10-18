@@ -1,8 +1,8 @@
 WCF-Generator.exe - конфигурируемый через файл настроек генератор кода, выполняющий следующие виды генерации:
 
-* [WCF (Service references)](WcfConfiguration) - генерация клиента для WCF-сервиса
-* [Repository](RepositoryConfiguration) - генерация репозиториев DO объектов и объектов RowMapper
-* [Serialize](SerializeConfiguration)
+* [WCF (Service references)]() - генерация клиента для WCF-сервиса
+* [Repository](https://github.com/yumapos/Yumapos-WCF-Generator/wiki/Генерация-репозиториев) - генерация репозиториев DO объектов и объектов RowMapper
+* [Serialize]()
 
 WCF-Generator.exe запускается с одним параметром - путь к файлу конфигурации (app.config). Путь может быть относительным. Пример запуска через bat-файл:
 ```
