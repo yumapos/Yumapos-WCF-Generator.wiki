@@ -16,11 +16,17 @@ WCF-Generator.exe запускается с одним параметром - п
 <configuration>
 ...
 <configSections>
+    <!-- Cofiguration of generation  wcf client-->
+    <section name="wcfClientGenerator" 
+             type="WCFGenerator.WcfClientGeneration.Configuration.WcfClientGenerator, WCF-Generator" 
+             allowLocation="false" 
+             allowDefinition="Everywhere" />
     <!-- Cofiguration of generation repositories-->
     <section name="repositoryGenerator" 
              type="WCFGenerator.RepositoriesGeneration.Configuration.RepositoryGenerator, WCF-Generator" 
              allowLocation="false" 
              allowDefinition="Everywhere" />
+    <!-- Cofiguration of generation serialize-->
     <section name="serialize" 
              type="WCFGenerator.SerializeGeneration.Configuration.SerializeConfiguration, WCF-Generator" />
   </configSections>
