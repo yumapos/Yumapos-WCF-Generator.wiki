@@ -1,6 +1,6 @@
 WCF-Generator.exe - конфигурируемый через файл настроек генератор кода, выполняющий следующие виды генерации:
 
-* [WCF (Service references)]() - генерация клиента для WCF-сервиса
+* [WCF (Service references)](Генерация-WCF-клиента) - генерация клиента для WCF-сервиса
 * [Repository](https://github.com/yumapos/Yumapos-WCF-Generator/wiki/Генерация-репозиториев) - генерация репозиториев DO объектов и объектов RowMapper
 * [Serialize]()
 * [Decorator class](https://github.com/yumapos/Yumapos-WCF-Generator/wiki/Генерация-классов-декораторов) - генерация классов декораторов
