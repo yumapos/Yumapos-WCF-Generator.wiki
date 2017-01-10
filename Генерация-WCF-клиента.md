@@ -76,3 +76,7 @@
 
     TODO пример
 
+---
+
+Developer of generation: [Denis Evseev](https://github.com/Denis-Evseev), [Anton Smirnov](https://github.com/AntonSmirnovYumasoft)
+
