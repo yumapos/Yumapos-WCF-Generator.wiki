@@ -32,6 +32,8 @@ WCF-Generator.exe запускается с одним параметром - п
     <!-- Cofiguration of generation serialize-->
     <section name="serialize" 
              type="WCFGenerator.SerializeGeneration.Configuration.SerializeConfiguration, WCF-Generator" />
+    <!-- Cofiguration of generation decorators-->
+    <section name="decoratorGenerator" type="WCFGenerator.DecoratorGeneration.Configuration.DecoratorGenerator, WCF-Generator" />
   </configSections>
 ...
 </configuration>
