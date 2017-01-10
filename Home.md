@@ -5,6 +5,8 @@ WCF-Generator.exe - конфигурируемый через файл наст�
 * [Serialize](Генерация-сереализации)
 * [Decorator class](https://github.com/yumapos/Yumapos-WCF-Generator/wiki/Генерация-классов-декораторов) - генерация классов декораторов
 
+[Добавление новой генерилки](Расширение генератора)
+
 WCF-Generator.exe запускается с одним параметром - путь к файлу конфигурации (app.config). Путь может быть относительным. Пример запуска через bat-файл:
 ```
 ..\..\Submodule.YumaPos.WcfGenerator\WCF-Generator.exe  ..\..\WCF-Generator.exe.config
