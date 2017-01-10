@@ -38,3 +38,7 @@ WCF-Generator.exe запускается с одним параметром - п
 ...
 </configuration>
 ```
+
+---
+
+Developers: [Denis Evseev](https://github.com/Denis-Evseev), [Anton Smirnov](https://github.com/AntonSmirnovYumasoft), [Anton Suhorukov](https://github.com/antonioxxl)
