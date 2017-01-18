@@ -39,6 +39,14 @@ WCF-Generator.exe запускается с одним параметром - п
 </configuration>
 ```
 
+Общая для всех генераторов настройка - путь к решению, относительный (относительно расположения файла конфигурации) и можно указывать полный путь
+
+```xml
+<appSettings>
+    <add key="SolutionPath" value="YumaPos.Server.WCF.sln" />
+  </appSettings>
+```
+
 ---
 
 Developers: [Denis Evseev](https://github.com/Denis-Evseev), [Anton Smirnov](https://github.com/AntonSmirnovYumasoft), [Anton Suhorukov](https://github.com/antonioxxl)
